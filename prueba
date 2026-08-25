@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industria Inteligente | IA + Ingeniería Industrial</title>
+<style>
+:root{
+  --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#667085;
+  --primary:#2457ff; --secondary:#00a7a0; --dark:#101828;
+  --border:#e4e7ec; --shadow:0 12px 30px rgba(16,24,40,.08);
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+nav{max-width:1150px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:var(--dark)}
+.logo span{color:var(--primary)}
+nav a{color:var(--text);text-decoration:none;margin-left:20px;font-size:14px;font-weight:600}
+.hero{background:linear-gradient(135deg,#101828,#1d3f9f);color:white;padding:90px 22px}
+.hero-inner{max-width:1150px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;gap:45px;align-items:center}
+.badge{display:inline-block;padding:7px 12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(255,255,255,.1);font-size:13px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:18px 0}
+.hero p{font-size:19px;color:#dbe4ff;max-width:700px}
+.btn{display:inline-block;margin-top:18px;padding:13px 20px;border-radius:10px;background:white;color:#173baf;text-decoration:none;font-weight:800}
+.ai-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.ai-card .circle{width:90px;height:90px;border-radius:50%;background:#fff;color:var(--primary);display:grid;place-items:center;font-size:42px;margin-bottom:20px}
+section{max-width:1150px;margin:auto;padding:75px 22px}
+.section-title{text-align:center;max-width:750px;margin:0 auto 42px}
+.section-title h2{font-size:36px;margin:0 0 10px}
+.section-title p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);padding:25px;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow)}
+.card .icon{font-size:30px}
+.card h3{margin:12px 0 7px}
+.card p{color:var(--muted);margin:0}
+.problem{background:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:28px}
+.stat{background:#f8faff;border:1px solid #dce5ff;padding:20px;border-radius:15px;text-align:center}
+.stat strong{display:block;font-size:30px;color:var(--primary)}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.step{padding:20px;background:#fff;border:1px solid var(--border);border-radius:15px;text-align:center}
+.step b{display:block;font-size:28px;color:var(--primary)}
+.comparison{width:100%;border-collapse:collapse;background:#fff;border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}
+.comparison th,.comparison td{padding:15px;text-align:left;border-bottom:1px solid var(--border)}
+.comparison th{background:#101828;color:#fff}
+.solution{background:linear-gradient(180deg,#eef3ff,#f5f7fb)}
+.cta{background:#101828;color:#fff;border-radius:25px;padding:45px;text-align:center}
+.cta p{color:#cbd5e1;max-width:700px;margin:auto}
+footer{background:#0b1220;color:#98a2b3;text-align:center;padding:30px 20px}
+footer strong{color:white}
+#demo{background:#fff}
+.dashboard{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:25px}
+.metric{border:1px solid var(--border);border-radius:15px;padding:20px}
+.metric small{color:var(--muted)}
+.metric strong{display:block;font-size:30px;margin-top:5px}
+.demo-box{background:#f8faff;border:1px solid #dce5ff;border-radius:18px;padding:25px}
+input,select{padding:12px;border:1px solid #d0d5dd;border-radius:9px;margin:5px;width:180px}
+button{padding:12px 18px;border:0;border-radius:9px;background:var(--primary);color:#fff;font-weight:700;cursor:pointer}
+#recommendation{margin-top:18px;padding:16px;background:#fff;border-radius:10px;display:none;border-left:4px solid var(--secondary)}
+@media(max-width:800px){
+ nav div:last-child{display:none}
+ .hero-inner,.grid,.stats,.process,.dashboard{grid-template-columns:1fr}
+ .hero{padding:65px 22px}
+ section{padding:55px 18px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+  <div class="logo">Industria<span>Inteligente</span> 🤖</div>
+  <div>
+    <a href="#problema">Problema</a>
+    <a href="#ia">IA</a>
+    <a href="#soluciones">Soluciones</a>
+    <a href="#demo">Demo</a>
+  </div>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="badge">Ingeniería Industrial + Inteligencia Artificial</span>
+      <h1>Industria inteligente, procesos eficientes.</h1>
+      <p>Descubre cómo la Inteligencia Artificial puede ayudar a las empresas a reducir desperdicios, anticipar problemas y tomar mejores decisiones.</p>
+      <a class="btn" href="#problema">Explorar el problema ↓</a>
+    </div>
+    <div class="ai-card">
+      <div class="circle">⚙️</div>
+      <h2>El objetivo</h2>
+      <p>Convertir datos de los procesos industriales en información útil para mejorar productividad, calidad, inventarios y mantenimiento.</p>
+    </div>
+  </div>
+</section>
+
+<section id="problema" class="problem">
+  <div class="section-title">
+    <h2>¿Cuál es el problema?</h2>
+    <p>En muchas empresas existen pérdidas que afectan la productividad y aumentan los costos.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">⏱️</div><h3>Tiempo perdido</h3><p>Esperas, movimientos innecesarios y procesos que podrían realizarse de forma más eficiente.</p></div>
+    <div class="card"><div class="icon">📦</div><h3>Inventario</h3><p>Exceso o falta de productos debido a una planificación poco precisa de la demanda.</p></div>
+    <div class="card"><div class="icon">🏭</div><h3>Fallos y defectos</h3><p>Errores de producción o fallas de maquinaria que pueden generar retrasos y costos adicionales.</p></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong>Tiempo</strong>Procesos más ágiles</div>
+    <div class="stat"><strong>Costos</strong>Menos desperdicio</div>
+    <div class="stat"><strong>Calidad</strong>Menos errores</div>
+    <div class="stat"><strong>Datos</strong>Mejores decisiones</div>
+  </div>
+</section>
+
+<section id="ia">
+  <div class="section-title">
+    <h2>¿Qué aporta la Inteligencia Artificial?</h2>
+    <p>La IA no reemplaza el análisis del ingeniero industrial: lo potencia mediante el uso de datos y predicciones.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">📈</div><h3>Predicción de demanda</h3><p>Analiza datos históricos para estimar necesidades futuras y apoyar la planificación.</p></div>
+    <div class="card"><div class="icon">🔧</div><h3>Mantenimiento predictivo</h3><p>Detecta patrones que pueden indicar una posible falla antes de que afecte la operación.</p></div>
+    <div class="card"><div class="icon">👁️</div><h3>Control de calidad</h3><p>La visión artificial puede ayudar a identificar defectos de productos de manera automatizada.</p></div>
+    <div class="card"><div class="icon">🚚</div><h3>Logística inteligente</h3><p>Puede apoyar la planificación de rutas, entregas y distribución de recursos.</p></div>
+    <div class="card"><div class="icon">📊</div><h3>Análisis de procesos</h3><p>Encuentra patrones en los datos para identificar cuellos de botella y oportunidades de mejora.</p></div>
+    <div class="card"><div class="icon">🧠</div><h3>Decisiones basadas en datos</h3><p>Convierte grandes cantidades de información en recomendaciones para la operación.</p></div>
+  </div>
+</section>
+
+<section class="solution" id="soluciones">
+  <div class="section-title">
+    <h2>De un problema a una solución</h2>
+    <p>Una estrategia de IA puede integrarse al trabajo tradicional de Ingeniería Industrial.</p>
+  </div>
+  <div class="process">
+    <div class="step"><b>01</b>Recolectar<br>datos</div>
+    <div class="step"><b>02</b>Analizar<br>procesos</div>
+    <div class="step"><b>03</b>Aplicar<br>IA</div>
+    <div class="step"><b>04</b>Tomar<br>decisiones</div>
+    <div class="step"><b>05</b>Medir y<br>mejorar</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Antes vs. con Inteligencia Artificial</h2>
+  </div>
+  <table class="comparison">
+    <tr><th>Enfoque tradicional</th><th>Con apoyo de IA</th></tr>
+    <tr><td>Decisiones basadas principalmente en experiencia</td><td>Decisiones apoyadas en datos y patrones</td></tr>
+    <tr><td>Detectar problemas después de ocurrir</td><td>Predecir posibles problemas</td></tr>
+    <tr><td>Estimación manual de demanda</td><td>Pronósticos basados en datos históricos</td></tr>
+    <tr><td>Mantenimiento reactivo</td><td>Mantenimiento predictivo</td></tr>
+    <tr><td>Inspección manual de algunos procesos</td><td>Automatización y visión artificial</td></tr>
+  </table>
+</section>
+
+<section id="demo">
+  <div class="section-title">
+    <h2>Mini simulador de Industria Inteligente</h2>
+    <p>Introduce algunos datos ficticios y observa una recomendación automática.</p>
+  </div>
+  <div class="demo-box">
+    <label>Producción diaria<br><input id="prod" type="number" min="1" value="1000"></label>
+    <label>Desperdicio (%)<br><input id="waste" type="number" min="0" max="100" value="12"></label>
+    <label>Fallas al mes<br><input id="fails" type="number" min="0" value="4"></label>
+    <br><button onclick="analyze()">Analizar proceso</button>
+    <div id="recommendation"></div>
+  </div>
+</section>
+
+<section>
+  <div class="cta">
+    <h2>El futuro de la industria es inteligente</h2>
+    <p>La combinación de Ingeniería Industrial, datos e Inteligencia Artificial permite buscar procesos más eficientes, sostenibles y orientados a la mejora continua.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>IndustriaInteligente</strong> · Proyecto académico · Ingeniería Industrial + IA
+</footer>
+
+<script>
+function analyze(){
+  const prod = Number(document.getElementById('prod').value);
+  const waste = Number(document.getElementById('waste').value);
+  const fails = Number(document.getElementById('fails').value);
+  const box = document.getElementById('recommendation');
+  let text = "";
+  if(waste >= 10) text += "🔴 Desperdicio elevado: conviene analizar las causas del desperdicio y aplicar mejora continua. ";
+  else text += "🟢 Desperdicio controlado: mantén el seguimiento mediante indicadores. ";
+  if(fails >= 3) text += "🔧 Hay varias fallas mensuales: un sistema de mantenimiento predictivo podría ser útil. ";
+  else text += "⚙️ Las fallas reportadas son bajas, pero conviene continuar monitoreándolas. ";
+  if(prod > 1500) text += "📈 El volumen de producción es alto: el análisis automático de datos puede ayudar a detectar cuellos de botella.";
+  else text += "📊 Puedes aumentar la precisión del análisis incorporando más datos históricos.";
+  box.textContent = text;
+  box.style.display = "block";
+}
+</script>
+</body>
+</html>
